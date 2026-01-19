@@ -1,5 +1,5 @@
 # Nazwa projektu
-MobileApp
+MobileApp 2.0
 
 ## Technologia
 React Native
